@@ -1,0 +1,283 @@
+/* ===================================
+   CONTENTS (contact.css)
+=================================== */
+/*
+   01) 🧩 COMPONENT: CONTACT HERO (layout text form)
+   02) 🧩 COMPONENT: CONTACT FORM (fields focus button)
+   03) 🧩 COMPONENT: CONTACT CARD (layout)
+   04) 🧩 COMPONENT: MAP
+   05) 🧩 COMPONENT: DETAILS LIST (icons)
+   06) 📱 RESPONSIVE: MOBILE (<= 700px)
+*/
+
+
+
+/* ===================================
+   01) 🧩 COMPONENT: CONTACT HERO (layout text form)
+=================================== */
+
+/* Layout ( flex gap ) */
+
+.contact-hero {
+  display: flex;
+  gap: 2.25em;
+  align-items: flex-start;
+  margin-bottom: 1.5em;
+}
+
+.contact-hero__left {
+  flex: 1;
+  margin: 0;
+  padding-top: 1.6em;
+  text-align: left;
+}
+
+.contact-hero__right {
+  flex: 0 0 52%;
+  max-width: 440px;
+}
+
+/* Content (text styles) */
+
+.contact-hero__content p {
+  font-size: 1.03rem;
+  font-weight: 700;
+  color: #111;
+}
+
+/* Form box ( visual wrapper ) */
+
+.contact-hero__form {
+  padding: 1em 1.3em 1em 1.2em;
+  background: #fbfbfb;
+  border-top: 2px solid #9a9a9a;
+  border-right: 1px solid #777777;
+  border-bottom: 1px solid #777777;
+  border-left: 1px solid #777777;
+  border-radius: 16px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.06);
+}
+
+
+
+/* ===================================
+   02) 🧩 COMPONENT: CONTACT FORM (fields focus button)
+=================================== */
+
+/* Inner Component */
+
+.contact-form label {
+  display: block;
+  margin: 0.45em 0 0.25em 0;
+  font-weight: 600;
+  color: #222;
+  text-align: center;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  border: 1px solid #dddddd;
+  border-radius: 10px;
+  background: #ffffff;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.contact-form input {
+  padding: 0.68em;
+}
+
+.contact-form textarea {
+  min-height: 44px;
+  padding: 0.65em;
+  resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: rgba(37, 99, 235, 0.50);
+  outline: 2px solid rgba(37, 99, 235, 0.7);
+  outline-offset: 2px; 
+  box-shadow: none;
+}
+
+.contact-form button {
+  margin-top: 0.55em;
+  padding: 0.75em 1.5em;
+  background-color: #C65252;
+  color: #ffffff;
+  border-radius: 8px;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+  width: 60%;
+  max-width: 260px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  transition: background-color 0.3s ease;
+}
+
+.contact-form button:hover {
+  opacity: 0.9;
+  background-color:#A44444; 
+}
+
+
+
+/* ===================================
+   03) 🧩 COMPONENT: CONTACT CARD (layout)
+=================================== */
+
+.contact-card {
+  display: flex;
+  gap: 2.25em;
+  align-items: flex-start;
+  padding: 1.5em;
+}
+
+.contact-card__left {
+  flex: 1;
+  padding: 0;
+}
+
+.contact-card__left h2 {
+  margin-bottom: 0.8em;
+  text-align: center; 
+}
+
+.contact-card__right h2 {
+  text-align: center; 
+}
+
+.contact-card__right {
+  flex: 0 0 40%;
+  padding: 0;
+  background: transparent;
+  max-width: 320px;
+}
+
+.contact-card__right .contact-icons {
+  padding-top: 1.6em;
+}
+
+
+
+/* ===================================
+   04) 🧩 COMPONENT: MAP
+=================================== */
+
+.map-wrap iframe {
+  width: 100%;
+  height: 320px;
+  border: 0;
+  border-radius: 12px;
+  display: block;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.06);
+}
+
+
+
+/* ===================================
+   05) 🧩 COMPONENT: DETAILS LIST (icons)
+=================================== */
+
+.contact-icons {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: center;
+}
+
+.contact-icons li {
+  padding: 0.7em 0;
+  border-top: 1px solid #eeeeee;
+}
+
+.contact-icons li:first-child {
+  border-top: none;
+}
+
+.contact-icons .icon {
+  display: inline-block;
+  width: 1.9em;
+  height: 1.9em;
+  border-radius: 50%;
+  border: 1px solid #e6e6e6;
+  position: relative;
+  vertical-align: middle;
+  margin-right: 0.55em;
+  text-align: center;
+  line-height: 1.9em;
+}
+
+.icon-pin::before,
+.icon-mail::before,
+.icon-web::before {
+  position: absolute;
+  top: 55%;
+  left: 50%;
+  transform: translate(-50%, -55%);
+  font-weight: 900;
+  color: #333;
+}
+
+.icon-pin::before { content: "📍"; font-size: 1.05em; }
+.icon-mail::before { content: "✉️"; font-size: 1.05em; }
+.icon-web::before { content: "💻"; font-size: 1.05em; }
+
+.contact-icons__label{
+  font-weight: 700;
+  color: #222;
+  vertical-align: middle;
+}
+
+.contact-icons__link {
+  font-weight: 600;
+  color: #222;
+  vertical-align: middle;
+  text-decoration: none;
+}
+
+
+
+/* ===================================
+   06) 📱 RESPONSIVE: MOBILE (<= 700px)
+=================================== */
+
+@media (max-width: 700px) {
+  
+  .contact-hero {
+    flex-direction: column;
+    padding: 1.4em;
+  }
+
+  .contact-hero__right {
+    margin-top: 1.3em;
+    max-width: none;
+  }
+
+  .contact-card {
+    flex-direction: column;
+    padding: 1.1em;
+  }
+
+  .contact-card__right .contact-icons {
+    padding-top: 0;
+  }
+
+  .contact-card__left {
+    padding: 0;
+  }
+
+  .contact-card__right {
+    margin-top: 1em;
+    padding: 0;
+  }
+
+  .map-wrap iframe {
+    height: 260px;
+  }
+}

@@ -1,0 +1,329 @@
+/* ===================================
+   CONTENTS (main.css)
+=================================== */
+/* 
+   01) 🌐 GLOBAL RESET + BASE
+   02) 🌐 GLOBAL UTILITIES (container card)
+   03) 🌐 GLOBAL LAYOUT (main layout spacing)
+   04) 🌐 GLOBAL ACCESSIBILITY (focus-visible)
+   05) 🌐 GLOBAL TYPE (h1 h2 p typography)
+   06) 🌐 GLOBAL TOKENS / SCALE (spacing font weights)
+   07) 🧩 COMPONENT: SITE HEADER
+   08) 🧩 COMPONENT: NAVIGATION
+   09) 🧩 COMPONENT: PAGE INTRO
+   10) 🧩 COMPONENT: FOOTER
+   11) 📱 RESPONSIVE: MOBILE (<= 700px)
+*/
+
+
+
+/* ===================================
+   01) 🌐 GLOBAL RESET + BASE
+=================================== */
+
+/* ---------- GLOBAL RESET ---------- */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ---------- BASE ---------- */
+
+body {
+  background: #f6f7fb;
+  font-family: 'Nunito', sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #222;
+
+  min-height: 100vh;
+  display: grid;
+  grid-template-rows: auto auto 1fr auto;
+}
+
+/* Page-specific background */
+body.page-home {
+  background: #fff;
+}
+
+
+
+/* ===================================
+   02) 🌐 GLOBAL UTILITIES (container card)
+=================================== */
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 1.2em;
+}
+
+.card{
+  background:#fff;
+  border-radius:12px;
+  border:1px solid rgba(0,0,0,0.08);
+  box-shadow:0 6px 16px rgba(0,0,0,0.06);
+
+  padding: 2.25em;
+  margin: 0 0 1.5em 0;
+}
+
+
+
+/* ===================================
+   03) 🌐 GLOBAL LAYOUT (main layout spacing)
+=================================== */
+
+main {
+  margin: 3em auto; /* xl */
+}
+
+
+
+/* ===================================
+   04) 🌐 GLOBAL ACCESSIBILITY (focus-visible)
+=================================== */
+
+a:focus {
+  outline: none;
+}
+
+a:focus-visible {
+  outline: 2px solid #111;
+  outline-offset: 2px;
+}
+
+
+
+/* ===================================
+   05) 🌐 GLOBAL TYPE (h1 h2 p typography)
+=================================== */
+
+h1 {
+  font-weight: 900;
+  font-size: 2.4rem;
+  line-height: 1.2;
+}
+
+h2 {
+  font-weight: 700;
+  font-size: 1.6rem;
+  line-height: 1.3;
+}
+
+p {
+  margin: 0 0 1.5em 0;
+}
+
+
+
+/* ===================================
+   06) 🌐 GLOBAL TOKENS / SCALE (spacing font weights)
+=================================== */
+
+/* ---------- TOKENS ---------- */
+
+/* Spacing scale (EM-based)
+   .spacing-s  - margin: 0.75em   (~12px)
+   .spacing-m  - margin: 1.5em    (~24px)
+   .spacing-l  - margin: 2.25em   (~36px)
+   .spacing-xl - margin: 3em      (~48px)
+
+  The rules:
+    component outside margin/padding: csak M/L/XL
+    inside micro-spacing (p, label, caption): S/M
+*/
+
+
+/*  Font-weight system - Nunito:
+
+Level        Weight     Where to use
+-----------------------------------------
+H1           900        Page header main title
+H2           700        Card titles, section headings
+Subtitle     600        Story subtitle, contact labels
+Body         400        Base text
+*/
+
+
+
+/* ===================================
+   07) 🧩 COMPONENT: SITE HEADER
+=================================== */
+
+.site-header {
+  background-color: #CABBB7;
+  width: 100%;
+  padding: 2em 0;
+}
+
+.site-header__inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.site-header__title {
+  font-size: 1.85em;
+  font-weight: 700;
+  margin-top: 1.05em;
+  line-height: 1.15;
+  letter-spacing: 0.2px;
+}
+
+.site-header__logo {
+  width: 280px;
+  height: auto;
+}
+
+
+
+/* ===================================
+   08) 🧩 COMPONENT: NAVIGATION
+=================================== */
+
+.main-nav {
+  width: 100%;
+  background-color: #C65252;
+  padding: 0.2em 2em;
+}
+
+.main-nav__list {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1.5em;
+
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.main-nav__link {
+  display: block;
+  padding: 0.45em 0.5em;
+  color: white;
+  font-size: 1.15rem;
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 5px solid transparent;
+}
+
+.main-nav__link--active {
+  border-bottom-color: #ffffff;
+  font-weight: 900;
+}
+
+/* Home page: no active underline */
+.page-home .main-nav__link--active {
+  border-bottom-color: transparent;
+}
+
+/* Nav focus overrides */
+.main-nav__link:focus {
+  outline: none;
+}
+
+.main-nav__link:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+
+
+/* ===================================
+   09) 🧩 COMPONENT: PAGE INTRO
+=================================== */
+
+.page-intro {
+  margin: 2em auto;
+  padding: 1.5em 1.4em;
+  text-align: center;
+  max-width: 100%;
+}
+
+
+
+/* ===================================
+   10) 🧩 COMPONENT: FOOTER
+=================================== */
+
+.site-footer {
+  width: 100%;
+  background-color: #CABBB7;
+  color: #333;
+  text-align: center;
+  padding: 1.4em 0;
+  margin-top: 2em;
+}
+
+.site-footer img {
+  display: block;
+  margin: 0 auto 0.6em auto;
+  max-width: 140px;
+  width: 140px;
+  height: auto;
+}
+
+.site-footer p {
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+
+
+/* ===================================
+   11) 📱 RESPONSIVE: MOBILE (<= 700px)
+=================================== */
+
+@media (max-width: 700px) {
+
+  .container {
+    width: 90%;
+  }
+
+   .site-header__inner { 
+    flex-direction: column; 
+  }
+
+  .site-header__title,
+  .site-header__logo {
+    text-align: center;
+  }
+
+  .site-header__title {
+    margin: 0 0 0.8em 0; 
+    text-align: center;
+    font-size: 1.35em;
+    line-height: 1.2;
+    word-break: break-word;
+  }
+
+  .site-header__logo {
+    width: 180px;
+    margin: 0 auto;
+  }
+
+  .main-nav {
+    padding: 0.2em 1em;
+  }
+
+  .main-nav__list {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .main-nav__item {
+    margin: 0;
+  }
+
+  .main-nav__link {
+    display: block;
+    padding: 0.8em 0.5em;
+    font-size: 1.1rem;
+    border-bottom: 5px solid transparent;
+  }
+}

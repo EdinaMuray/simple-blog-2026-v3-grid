@@ -1,0 +1,149 @@
+/* ===================================
+   CONTENTS (blog.css)
+=================================== */
+/*
+   01) 🧩 COMPONENT: POST TITLE + SUBTITLE 
+   02) 🧩 COMPONENT: STORY CARD (base)
+   03) 🧩 COMPONENT: STORY CARD MEDIA (float layout)
+   04) 🧩 COMPONENT: FIGCAPTION
+   05) 🧩 COMPONENT: TEXT
+   06) 📱 RESPONSIVE: MOBILE (<= 700px)
+*/
+
+
+
+/* ===================================
+   01) 🧩 COMPONENT: POST TITLE + SUBTITLE
+=================================== */
+
+.story-card__title {
+  margin: 0 0 0.25em 0;
+  font-size: 1.4em;
+  font-weight: 900;
+  color: #111;
+}
+
+.story-card__subtitle {
+  margin: 0 0 1em 0;
+  color: rgba(0,0,0,0.65);
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+
+
+/* ===================================
+   02) 🧩 COMPONENT: STORY CARD (base)
+=================================== */
+
+.story-card {
+  display: flex;
+  gap: 2.25em;
+  align-items: flex-start;
+  margin: 0 0 1.5em 0;   
+}
+
+
+
+/* ===================================
+   03) 🧩 COMPONENT: STORY CARD MEDIA (float layout)
+=================================== */
+
+.story-card__media {  
+  flex: 0 0 36%;
+  margin: 0;     
+  text-align: left; 
+}
+
+.story-card--media-right {
+  flex-direction: row-reverse;
+}
+
+
+.story-card--media-right .story-card__media {
+  text-align: right;
+}
+
+/* NOTE 💡: image fitting with max-height:
+   - height auto prevents overstretching (avoid height: 100%)
+   - object-fit keeps correct cropping
+   - object-position defines visual center
+ */
+.story-card__media img {
+  height: auto;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  max-width: 100%;
+  border-radius: 12px;
+}
+
+
+
+/* ===================================
+   04) 🧩 COMPONENT: FIGCAPTION
+=================================== */
+
+.story-card__caption {
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 0.3em 0.7em;
+}
+
+
+
+/* ===================================
+   05) 🧩 COMPONENT: TEXT
+=================================== */
+
+.story-card__text {
+  flex: 1;
+  min-width: 0; 
+  line-height: 1.7;
+  color: #222;
+  text-align: left;
+  margin: 0;
+  padding: 0;
+}
+
+/* NOTE 💡: ensure the first element in the text block has no extra top margin */
+.story-card__text > :first-child {
+  margin-top: 0;
+}
+
+.story-card__text p:last-child {
+  margin-bottom: 0;
+}
+
+
+
+/* ===================================
+   06) 📱 RESPONSIVE: MOBILE (<= 700px)
+=================================== */
+
+@media (max-width: 700px) {
+
+  .page-intro__title {
+    font-size: 1.75em;
+  }
+
+  .story-card {
+    flex-direction: column;
+    gap: 0.9em;
+    padding: 1.5em;
+    margin: 0 0 2em 0;
+  }
+
+  .story-card__media {
+    flex-basis: auto;
+    width: 100%;
+    margin: 0;
+    text-align: left;
+  }
+
+  .story-card__media img {
+    height: 220px;
+    width: 100%;
+    object-fit: cover;
+  }
+}

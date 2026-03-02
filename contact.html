@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Contact page for Edina Muray – future Full-Stack Web Developer."
+    />
+
+    <title>Contact - Edina Muray</title>
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/contact.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body class="page-contact">
+
+    <header class="site-header">
+      <div class="site-header__inner container">
+        <p class="site-header__title">Edina Muray - Full Stack Web Developer</p>
+        <img class="site-header__logo" src="img/logo.png" alt="Code Factory logo" />
+      </div>
+    </header>
+    
+    <nav class="main-nav">
+      <ul class="main-nav__list">
+        <li class="main-nav__item">
+          <a href="index.html" class="main-nav__link">Home</a>
+        </li>
+        <li class="main-nav__item">
+          <a href="blog.html" class="main-nav__link">Blog</a>
+        </li>
+        <li class="main-nav__item">
+          <a href="about.html" class="main-nav__link">About me</a>
+        </li>
+        <li class="main-nav__item">
+          <a href="contact.html" class="main-nav__link main-nav__link--active">Contact</a>
+        </li>
+      </ul>
+    </nav>
+
+    <main class="container">
+    
+      <header class="page-intro">
+        <h1 class="page-intro__title">Let’s get in touch</h1>
+        <p class="page-intro__subtitle">Feel free to send me a message below</p>
+      </header>
+
+      <section>
+
+        <article class="contact-hero card">
+          <div class="contact-hero__left">
+            <div class="contact-hero__content">
+              <p>
+                I’m Edina, a future Full-Stack Web Developer based in Vienna, Austria.
+                I enjoy building websites where functionality and aesthetics work together.
+              </p>
+              <p>
+                I love creating clean, user-friendly interfaces and solving logical challenges
+                behind the scenes. Coding gives me the perfect mix of creativity and structure.
+              </p>
+              <p>
+                If you’d like to collaborate, have a question, or just want to say hello,
+                feel free to send me a message below.
+              </p>
+            </div>
+          </div>
+          
+          <div class="contact-hero__right">
+            <form class="contact-hero__form contact-form" action="#" method="post">
+              <label for="name">Your name</label>
+              <input id="name" name="name" type="text" placeholder="John Doe" required />
+
+              <label for="email">Your email</label>
+              <input id="email" name="email" type="email" placeholder="john@example.com" required />
+
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                placeholder="Write your message..."
+                required
+              ></textarea>
+
+              <button type="submit">Send</button>
+            </form>
+          </div>
+        </article>
+
+        <article class="contact-card card">
+          <div class="contact-card__left">
+            <h2>Location</h2>
+
+            <div class="map-wrap">
+              <iframe
+                title="Map - Vienna"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=16.3430%2C48.1980%2C16.4030%2C48.2180&layer=mapnik&marker=48.208174%2C16.373819"
+                style="border:0;"
+                loading="lazy"
+                allowfullscreen=""
+              ></iframe>
+            </div>
+          </div>
+
+          <aside class="contact-card__right">
+            <h2>Details</h2>
+
+            <ul class="contact-icons">
+              <li>
+                <span class="icon icon-pin" aria-hidden="true"></span>
+                <span class="contact-icons__label">Vienna, Austria</span>
+              </li>
+              <li>
+                <span class="icon icon-mail" aria-hidden="true"></span>
+                <a class="contact-icons__link" href="mailto:edina@example.com">edina@example.com</a>
+              </li>
+              <li>
+                <span class="icon icon-web" aria-hidden="true"></span>
+                <a class="contact-icons__link" href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+              </li>
+            </ul>
+          </aside>
+        </article>
+
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <img src="img/logo.png" alt="Code Factory logo" />
+      <p>Edina Muray - Code Factory 2020</p>
+    </footer>
+  </body>
+</html>

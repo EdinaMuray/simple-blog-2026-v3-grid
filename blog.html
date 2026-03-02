@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Edina Muray's first website project with HTML5 semantic structure and basic responsive layout."
+    />
+
+    <title>Blog - Edina Muray</title>
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/blog.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body class="page-blog">
+
+    <header class="site-header">
+      <div class="site-header__inner container">
+        <p class="site-header__title">Edina Muray - Full Stack Web Developer</p>
+        <img class="site-header__logo" src="img/logo.png" alt="Code Factory logo" />
+      </div>
+    </header>
+
+    <nav class="main-nav">
+      <ul class="main-nav__list">
+        <li class="main-nav__item">
+          <a href="index.html" class="main-nav__link">Home</a>
+        </li>
+        <li class="main-nav__item">
+          <a href="blog.html" class="main-nav__link main-nav__link--active">Blog</a>
+        </li>
+        <li class="main-nav__item">
+          <a href="about.html" class="main-nav__link">About me</a>
+        </li>
+        <li class="main-nav__item">
+          <a href="contact.html" class="main-nav__link">Contact</a>
+        </li>
+      </ul>
+    </nav>
+
+    <main class="container">
+
+      <header class="page-intro">
+        <h1 class="page-intro__title">Coding Stories</h1>
+        <p class="page-intro__subtitle">Everything about coding and around</p>
+      </header>
+
+      <section>
+        <article class="story-card story-card--media-right card">
+
+          <figure class="story-card__media">
+            <img
+              src="img/blog/blog-img-1.jpg"
+              alt="Tom standing in front of a flipchart"
+            />
+            <figcaption class="story-card__caption">Tom (24)</figcaption>
+          </figure>
+
+          <div class="story-card__text">
+            <h2 class="story-card__title">Tom (24): My First Lines of Code</h2>
+            <p class="story-card__subtitle">
+              Smaller groups, faster progress, real skills.
+            </p>
+
+            <p>
+              I found out about CodeFactory through a friend of a friend who knew I
+              was interested in coding. After checking the homepage and watching a
+              few videos, I decided to give it a try. University had felt slow and
+              impersonal, full of unrelated courses, so the focused, practical
+              approach of CodeFactory was a clear contrast: just coding, smaller
+              groups, and an individual learning experience. The environment is much
+              freer than I expected—there’s plenty of self-study, but teachers and
+              peers are always around to help, and the overall atmosphere is far
+              more personal than at large institutions.
+            </p>
+
+            <p>
+              I’m currently in week 4 of the 15-week Full Stack course. Compared to
+              Front-End or Back-End only tracks, it takes more time and costs more,
+              but I believe the broader skill set will open more opportunities. The
+              program is much faster than a traditional degree and ideal for those
+              who want to enter the job market sooner. It’s challenging but
+              engaging, and I’m motivated to continue coding and eventually find a
+              good job. Although companies used to prefer university diplomas, the
+              current shortage of skilled workers means they increasingly care
+              about what you can actually do.
+            </p>
+          </div>
+        </article>
+
+        <article class="story-card story-card--media-left card">
+          <figure class="story-card__media">
+            <img
+              src="img/blog/blog-img-2.jpg"
+              alt="Kate working at a computer"
+            />
+            <figcaption class="story-card__caption">Kate (35)</figcaption>
+          </figure>
+
+          <div class="story-card__text">
+            <h2 class="story-card__title">Kate (35): Turning Experience into Tech</h2>
+            <p class="story-card__subtitle">15 weeks, no fluff—just what I needed.</p>
+
+            <p>
+              I discovered CodeFactory after seeing Lisa, one of the co-founders,
+              give a Back-End talk in May 2018. I was immediately drawn in—not only
+              because the courses are in English and the program runs for just 15
+              weeks, but also because the entire concept felt refreshingly practical
+              and doable. The talk showed a hands-on, down-to-earth approach to
+              teaching that really resonated with me. In contrast, the alternatives
+              I found were expensive MA programs packed with leadership and
+              management topics I already had 15 years of experience with. I didn’t
+              want to spend time or money on material I had long since mastered when
+              what I truly needed was a direct path into coding.
+            </p>
+
+            <p>
+              With a background in business and economics, I wanted to transition
+              into computer science, an area many in my generation never truly
+              learned. Back then, “computer science” meant making databases in Excel,
+              not actual coding. CodeFactory stood out because it focuses precisely
+              on the skills I’m missing without burdening students with unnecessary
+              extras. In a modern managerial environment, it’s essential to be able 
+              to communicate with programmers—and this program gives me exactly that
+              bridge.
+            </p>
+          </div>
+        </article>
+
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <img src="img/logo.png" alt="Code Factory logo" />
+      <p>Edina Muray - Code Factory 2020</p>
+    </footer>
+  </body>
+</html>

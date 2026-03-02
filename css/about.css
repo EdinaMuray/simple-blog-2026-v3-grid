@@ -1,0 +1,167 @@
+/* ===================================
+   CONTENTS (about.css)
+=================================== */
+/*
+   01) 🧩 COMPONENT: HERO CARD (layout text media)
+   02) 🧩 COMPONENT: FEATURES ( grid )
+   03) 📱 RESPONSIVE: TABLET (<= 900px)
+   04) 📱 RESPONSIVE: MOBILE (<= 700px)
+*/
+
+
+
+/* ===================================
+   01) 🧩 COMPONENT: HERO CARD (layout text media)
+=================================== */
+
+.hero-card {
+  display: flex;
+  gap: 2.25em;
+  align-items: flex-start;
+
+  padding: 3em 3em 1em 3em;
+  margin: 3em 0 1.5em 0;
+}
+
+.hero-card__left {
+  flex: 1;
+}
+
+.hero-card__right {
+  flex: 0 0 40%;
+  margin: 0;
+  text-align: right;
+}
+
+.hero-card__title {
+  margin: 0 0 0.2em 0;
+  font-size: 2.4em;
+  font-weight: 900;
+  line-height: 1.05;
+  color: #111;
+}
+
+.hero-card__subtitle {
+  margin: 0 0 1.2em 0;
+  font-weight: 900;
+  color: #2d3548;
+}
+
+.hero-card__text p {
+  line-height: 1.75;
+  color: #1f2433;
+}
+
+.hero-card__left,
+.hero-card__left p,
+.hero-card__text p {
+  text-align: left;
+}
+
+.hero-card__right img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 14px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.06);
+}
+
+
+
+/* ===================================
+   02) 🧩 COMPONENT: FEATURES ( grid )
+=================================== */
+
+.features {
+  padding: 1.6em;
+  margin: 2.25em 0 1.5em; 
+}
+
+.features__title {
+  margin: 0 0 1.2em 0;
+  font-size: 1.8em;
+  font-weight: 900;
+  color: #222;
+  text-align: left;
+}
+
+.features__wrap {
+  display: grid;
+  gap: 1.4em;
+  margin: 0;
+
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.features__card {
+  margin: 0;
+  text-align: center;
+
+  background: #fff;
+  border: 1px solid #e6e6e6;
+  border-radius: 12px;
+  padding: 1.1em;
+}
+
+.features__card--wide {
+  grid-column: 1 / -1;
+}
+
+.features__card h3 {
+  margin: 0 0 0.7em 0;
+  font-weight: 900;
+  color: #111;
+}
+
+.features__card p {
+  margin: 0;
+  line-height: 1.65;
+  color: #1f2433;
+}
+
+
+
+/* ===================================
+   03) 📱 RESPONSIVE: TABLET (<= 900px)
+=================================== */
+
+@media (max-width: 900px) {
+
+  .hero-card {
+    flex-direction: column;
+  }
+
+  .hero-card__right {
+    text-align: center;
+    margin-top: 1.2em;
+  }
+
+  .features__wrap {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+/* ===================================
+   04) 📱 RESPONSIVE: MOBILE (<= 700px)
+=================================== */
+
+@media (max-width: 700px) {
+  
+  .hero-card {
+    padding: 1.4em;
+  }
+
+  .hero-card__title {
+    font-size: 2em;
+  }
+
+  .features__title {
+    font-size: 1.5em;
+  }
+
+  .features {
+    padding: 1.2em;
+  }
+}
